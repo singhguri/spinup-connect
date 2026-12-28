@@ -1,0 +1,10 @@
+name: spinup
+kind: model-provider
+version: 1.1.0
+description: Use the open model you run on Spinup. Sign in once in the browser; whichever model is running answers.
+author: Spinup
+license: MIT
+homepage: https://spinnup.ca
+requires_hermes: ">=0.23.0"
+optional_env:
+  - SPINUP_API_KEY
