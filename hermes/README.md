@@ -25,7 +25,7 @@ The model is always called `spinup`. When you stop one model and start another, 
 
 - It talks only to `https://spinnup.ca`.
 - When you sign in, it sends the name of your computer, so that you can tell your devices apart in Spinup.
-- Your messages, tool descriptions and tool results go through spinnup.ca to the server you rented. Spinup does not store or log them. The company that owns the GPU is Hostinger, Runpod, Vast.ai or GPU.ai, and the app shows which one.
+- Your messages, tool descriptions and tool results go through spinnup.ca to the server you rented. Spinup does not store or log them. The server runs at a company that rents out GPUs, not on a machine of ours.
 - Hermes stores the key as `SPINUP_API_KEY`. You can take it back in Spinup, under Hermes.
 - It has no tools, hooks, background processes, usage tracking or self-updates.
 
